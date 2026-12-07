@@ -67,3 +67,15 @@ a {
   border-right-color: var(--contact-text);
   border-bottom-color: var(--contact-text);
 }
+
+@supports (field-sizing: content) {
+  #input-vzkaz {
+    field-sizing: content;
+  }
+}
+@supports not (field-sizing: content) {
+  #input-vzkaz.filled:not([style]) {
+    min-height: 12em;
+    overflow-y: auto;
+  }
+}
