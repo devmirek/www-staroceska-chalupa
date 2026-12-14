@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-64 28 631 484" role="img" lang="en" aria-labelledby="plan-title">
+<title id="plan-title">Timbered Room – Lower level</title>
+<defs>
+<style>:root{--ink:#243533;--wood:#80502f;--water:#246782;--quilt:#edd7d3;--fold:#d9aba6;--mattress:#e2b4af;font-family:system-ui,sans-serif}
+.floor { fill: var(--floor-fill, #fbf5e8); }
+.bath { fill: var(--bath-fill, #e8f4f5); }
+.masonry { fill: rgb(212, 222, 216); stroke: var(--ink); stroke-width: 2.5; }
+.partition { fill: rgb(202, 177, 156); stroke: rgb(130, 101, 84); stroke-width: 1.45; }
+.shower-wall { fill: none; stroke: rgb(130, 101, 84); stroke-width: 3; }
+.shower-curtain { fill: none; stroke: rgb(56, 120, 139); stroke-width: 1.2; stroke-dasharray: 4, 3; }
+.uncertain, .rail, .window, .approx-window, .arrow, .scale { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.window { stroke: var(--water); stroke-width: 2; }
+.approx-window { stroke: var(--water); stroke-width: 2; stroke-dasharray: 3, 3; }
+.door-leaf, .door-arc, .door-closed { fill: none; stroke: rgb(164, 83, 37); stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.door-leaf { stroke-width: 1.9; }
+.door-arc { stroke-width: 1.1; }
+.door-closed { stroke-width: 0.8; stroke-dasharray: 2, 2; }
+.door-hinge { fill: rgb(164, 83, 37); }
+.arrow { stroke: rgb(164, 83, 37); stroke-width: 2.6; marker-end: url("#arrowhead"); }
+.oak, .oak-line, .upholstery, .quilt, .linen, .china, .basin, .fixture-line, .tile { stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.oak { fill: url("#oak-grain"); stroke: rgb(121, 86, 58); stroke-width: 0.85; }
+.oak-line { fill: none; stroke: rgb(148, 108, 73); stroke-width: 0.55; }
+.knob { fill: rgb(121, 86, 58); }
+.upholstery { fill: rgb(212, 221, 203); stroke: rgb(94, 113, 94); stroke-width: 0.8; }
+.quilt { fill: var(--quilt, #e0ecd9); stroke: rgb(117, 130, 118); stroke-width: 0.65; }
+.fold { fill: var(--fold, #c3d7bc); }
+.linen { fill: rgb(255, 253, 245); stroke: rgb(124, 132, 118); stroke-width: 0.55; }
+.china { fill: url("#porcelain"); stroke: rgb(49, 117, 139); stroke-width: 0.85; }
+.basin { fill: rgb(223, 237, 240); stroke: rgb(109, 158, 174); stroke-width: 0.65; }
+.fixture-line, .tile { fill: none; stroke: rgb(79, 132, 149); stroke-width: 0.6; }
+.tile { stroke: rgb(164, 196, 205); stroke-width: 0.45; }
+.label, .small, .water-text, .direction { text-anchor: middle; fill: var(--ink); font-size: 18px; font-weight: 650; }
+.small { font-size: 15px; font-weight: 550; }
+.water-text { fill: rgb(37, 90, 109); font-size: 14px; }
+.direction { fill: rgb(131, 61, 30); font-size: 15px; font-weight: 750; }
+.equipment-label { paint-order: stroke; stroke: rgb(255, 253, 245); stroke-width: 2.7; stroke-linejoin: round; }</style>
+<g id="footprint-302">
+<use class="floor" href="#shape-302"/>
+<path class="floor" d="M390 400H450V410H390Z M640 203H650V278H640Z"/>
+<path class="bath" d="M320 410H520V540H440V605H320Z M440 460H520V468H440Z" fill-rule="evenodd"/>
+</g>
+<path id="shape-302" d="M290 40H640V395H520V400H320V395H290Z"/>
+<clipPath id="crop-302">
+<path d="M245-3H650V395H642V455H529V552H448V613H315V438H245Z"/>
+</clipPath>
+<g id="fixed-12">
+<path class="masonry" d="M250 0H340V40H290V120H250Z M420 0H1050V95H1010V40H420Z M250 200H290V395H320V435H0V395H250Z M520 395H640V455H520Z M730 395H765V435H730Z M980 395H1010V330H1050V395H1090V595H1050V445H980Z M1010 175H1050V250H1010Z"/>
+<path class="masonry" d="M0 435H40V515H0Z M0 595H40V685H0Z M0 765H40V845H200V885H0Z M280 845H610V885H280Z M690 845H900V885H690Z M980 845H1050V675H1090V885H980Z"/>
+<path id="roubeni-302" d="M445 29H640V40H445Z" fill="#79563c"/>
+<path class="window" d="M340 17h80m-80 7h80 M267 120v80m6-80v80 M1027 95v80m6-80v80 M1027 250v80m6-80v80 M17 515v80m6-80v80 M17 685v80m6-80v80 M200 862h80m-80 7h80 M900 862h80m-80 7h80 M1067 595v80m6-80v80"/>
+<path class="approx-window" d="M610 862h80m-80 7h80"/>
+</g>
+<g id="partitions-12">
+<path class="partition" d="M640 40H650V203H640Z M640 278H650V395H640Z M320 400H390V410H320Z M450 400H520V410H450Z M310 435H320V605H440V540H520V455H530V550H450V615H310Z M520 410H530V455H520Z M440 460H520V468H440Z"/>
+<path class="partition" d="M967 418H975V502H967Z M480 620H560V628H480Z M530 542H560V550H530Z"/>
+<path class="partition" d="M795 435H807V445H805V845H795Z M882 435H885V445H882Z M885 418H895V525H885Z M885 585H1050V595H885Z M895 408H980V418H895Z"/>
+<path class="partition" d="M470 550H480V664H470Z M470 724H480V751H470Z M470 831H480V845H470Z M480 730H625V455H635V740H480Z"/>
+</g>
+<g id="swing-door">
+<path class="door-closed" d="M0 0H1"/>
+<path class="door-arc" d="M1 0A1 1 0 0 0 0-1"/>
+<path class="door-leaf" d="M0 0V-1"/>
+<circle class="door-hinge" r=".044"/>
+</g>
+<symbol id="wardrobe" viewBox="0 0 100 70" preserveAspectRatio="none">
+<rect class="oak" x="2" y="3" width="96" height="62" rx="5"/>
+<path class="oak-line" d="M8 10h84M8 14h84v43H8Z M50 14v43M9 60h82"/>
+<circle class="knob" cx="43" cy="52" r="2.4"/>
+<circle class="knob" cx="57" cy="52" r="2.4"/>
+<path class="oak-line" d="M10 65v3m80-3v3"/>
+</symbol>
+<linearGradient id="oak-grain" x1="0%" y1="0%" x2="80%" y2="100%">
+<stop stop-color="#f6e5c6"/>
+<stop offset="1" stop-color="#d9b387"/>
+</linearGradient>
+<symbol id="armchair" viewBox="0 0 48 52" preserveAspectRatio="none">
+<rect class="upholstery" x="3" y="3" width="42" height="46" rx="9"/>
+<rect class="linen" x="11" y="14" width="26" height="27" rx="6"/>
+<path class="upholstery" d="M7 8q17-8 34 0v8q-17-5-34 0Z"/>
+<path class="oak-line" d="M8 17v23m32-23v23"/>
+</symbol>
+<symbol id="bench" viewBox="0 0 100 26" preserveAspectRatio="none">
+<rect class="oak" x="2" y="3" width="96" height="20" rx="3"/>
+<path class="oak-line" d="M6 8h88M6 18h88M13 23v2m74-2v2"/>
+</symbol>
+<symbol id="dining-table" viewBox="0 0 100 68" preserveAspectRatio="none">
+<rect class="oak" x="2" y="2" width="96" height="64" rx="6"/>
+<rect class="oak-line" x="7" y="7" width="86" height="54" rx="4"/>
+<path class="oak-line" d="M10 16c18-3 32-3 43-2M44 55c12 1 26 0 46-3"/>
+<ellipse class="oak-line" cx="81" cy="17" rx="5" ry="2.7"/>
+</symbol>
+<symbol id="dining-chair" viewBox="0 0 40 40" preserveAspectRatio="none">
+<rect class="oak" x="5" y="6" width="30" height="30" rx="6"/>
+<path class="oak-line" d="M11 13h18v17H11Z M8 35v3m24-3v3"/>
+<path class="oak" d="M3 11V4q17-6 34 0v7q-17-5-34 0Z"/>
+</symbol>
+<symbol id="double-bed" viewBox="0 0 100 100" preserveAspectRatio="none">
+<use href="#bed-frame"/>
+<use href="#bed-pillow" x="10" y="9" width="38" height="18"/>
+<use href="#bed-pillow" x="52" y="9" width="38" height="18"/>
+<use href="#bed-cover"/>
+</symbol>
+<g id="bed-frame">
+<rect class="oak" x="1.5" y="1.5" width="97" height="97" rx="5"/>
+<rect class="linen" x="7" y="8" width="86" height="87" rx="6"/>
+<path class="oak-line" d="M7 5h86M9 97h82"/>
+</g>
+<symbol id="bed-pillow" viewBox="0 0 40 22" preserveAspectRatio="none">
+<path class="linen" d="M4 2q16 3 32 0 3 1 2 5v8q1 4-2 5-16-3-32 0-3-1-2-5V7q-1-4 2-5Z"/>
+<path d="M5 5q15 2 30 0M5 17q15-2 30 0" fill="none" stroke="#adb0a1" stroke-width=".6" vector-effect="non-scaling-stroke"/>
+</symbol>
+<g id="bed-cover">
+<path class="quilt" d="M8 32Q8 29 13 29H87Q92 29 92 32V89Q92 94 86 94H14Q8 94 8 89Z"/>
+<path class="fold" d="M9 33h82v11H9Z"/>
+<path d="M14 50v37q0 3 4 3h64q4 0 4-3V50" fill="none" stroke="#667b70" stroke-opacity=".32" stroke-width=".65" stroke-dasharray="2 2" vector-effect="non-scaling-stroke"/>
+</g>
+<symbol id="stairs" viewBox="0 0 60 120" preserveAspectRatio="none">
+<rect class="oak" x="1" y="1" width="58" height="118" rx="2"/>
+<path class="oak-line" d="M5 2v116M55 2v116M5 15h50M5 30h50M5 45h50M5 60h50M5 75h50M5 90h50M5 105h50"/>
+<path d="M6 13h48M6 28h48M6 43h48M6 58h48M6 73h48M6 88h48M6 103h48" fill="none" stroke="#fff2d6" stroke-width=".6" vector-effect="non-scaling-stroke"/>
+</symbol>
+<marker id="arrowhead" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto">
+<path d="M0 0 8 4 0 8Z" fill="#a45325"/>
+</marker>
+<g id="sink">
+<path id="sink-outline" class="china" d="M-25 0H25Q27.5 0 27.5 4V20C27.5 36 16 45 0 45S-27.5 36-27.5 20V4Q-27.5 0-25 0Z"/>
+<path class="basin" d="M-22 13Q0 9 22 13V20C22 31 13 38 0 38S-22 31-22 20Z"/>
+<path class="fixture-line" d="M0 4v9"/>
+<circle cx="0" cy="21" r="1.6" fill="#397285"/>
+</g>
+<linearGradient id="porcelain" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop stop-color="#fff"/>
+<stop offset="1" stop-color="#d3e8ed"/>
+</linearGradient>
+<symbol id="shower-tray" viewBox="0 0 80 80" preserveAspectRatio="none" overflow="visible">
+<rect width="80" height="80" fill="#e1edef"/>
+<path class="tile" d="M20 0v80m20-80v80m20-80v80M0 20h80M0 40h80M0 60h80"/>
+<path class="shower-wall" d="M0 80V0H80V80"/>
+<path class="shower-curtain" d="M3 78H77"/>
+<circle class="china" cx="40" cy="60" r="4.3"/>
+<path class="fixture-line" d="M38 59h4m-4 2h4M10 2v9h9m-7 3 4 3"/>
+</symbol>
+<g id="toilet">
+<path id="toilet-outline" class="china" d="M-14 0H14C17 8 18 18 18 31C18 45 11 54 0 54S-18 45-18 31C-18 18-17 8-14 0Z"/>
+<ellipse class="basin" cx="0" cy="31" rx="12" ry="17"/>
+<path class="fixture-line" d="M-11 7h22"/>
+</g>
+</defs>
+<g transform="matrix(0 1 -1 0 550 -210)">
+<use href="#footprint-302"/>
+<g clip-path="url(#crop-302)">
+<use href="#fixed-12"/>
+<use href="#partitions-12"/>
+</g>
+</g>
+<g id="doors-302">
+<g class="door-swing" transform="translate(150 240) rotate(-90) scale(60 -60)">
+<use href="#swing-door"/>
+</g>
+<g class="door-swing" transform="translate(347 430) scale(-75 75)">
+<use href="#swing-door"/>
+</g>
+</g>
+<use href="#wardrobe" x="155" y="89" width="68" height="57"/>
+<text class="label equipment-label" x="189" y="123">Wardrobe</text>
+<use href="#armchair" x="237" y="90" width="61" height="67"/>
+<use href="#bench" x="394" y="83" width="108" height="32"/>
+<use href="#dining-table" x="381" y="115" width="122" height="70"/>
+<text class="label equipment-label" x="441" y="156">Table</text>
+<use href="#dining-chair" x="337" y="130" width="42" height="42" transform="rotate(-90 358 151)"/>
+<use href="#dining-chair" x="440" y="187" width="42" height="42" transform="rotate(180 461 208)"/>
+<svg x="355" y="235" width="155" height="195" viewBox="1.5 1.5 97 97" preserveAspectRatio="none" transform="rotate(180 432.5 332.5)">
+<use href="#double-bed" width="100" height="100"/>
+</svg>
+<text class="label equipment-label" x="433" y="323">Double bed</text>
+<text class="small" x="539" y="334" transform="rotate(-90 539 334)">Log wall</text>
+<use href="#stairs" x="156" y="244" width="66" height="113"/>
+<path class="arrow" d="M189 256v87 M310 468v-30"/>
+<text class="direction" x="263" y="306">Up</text>
+<text class="direction" x="310" y="488">From hall</text>
+<text class="water-text" x="67" y="137">Bathroom</text>
+<use href="#sink" transform="translate(-55 187) rotate(-90)"/>
+<use href="#shower-tray" x="12" y="230" width="70" height="80" transform="rotate(180 47 270)"/>
+<text class="water-text equipment-label" x="47" y="274">Shower</text>
+<use href="#toilet" transform="translate(115 310) rotate(180)"/>
+<text class="water-text" x="115" y="250">WC</text>
+</svg>
